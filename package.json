@@ -1,0 +1,48 @@
+{
+  "name": "sec-reg-sp-breach-linter",
+  "displayName": "SEC Reg S-P 30-Day Breach Notice Linter",
+  "description": "Free local linter for amended SEC Regulation S-P (17 CFR 248.30) incident-response JSON configs, 30-day breach-notice deadlines, and service-provider 72h notification controls.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/sec-reg-sp-breach-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/sec-reg-sp-ria-30-day-breach-notice-generator/?utm_source=openvsx&utm_medium=ext&utm_campaign=sec_reg_sp_2027",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["sec reg s-p", "17 cfr 248.30", "ria compliance", "breach notification", "incident response", "broker dealer", "30-day notice"],
+  "activationEvents": [
+    "onCommand:secRegSp.scanWorkspace",
+    "onCommand:secRegSp.exportSarif",
+    "onCommand:secRegSp.openWebTool",
+    "onCommand:secRegSp.openUpgrade",
+    "onCommand:secRegSp.copyExpenseNote",
+    "onView:secRegSpView",
+    "workspaceContains:**/*reg-sp*.json",
+    "workspaceContains:**/*incident-response*.json",
+    "onLanguage:json"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/regSp.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "sec-reg-sp-breach-linter", "title": "SEC Reg S-P Linter", "icon": "media/sidebar-icon.svg" }]
+    },
+    "views": {
+      "sec-reg-sp-breach-linter": [{ "id": "secRegSpView", "name": "Reg S-P 248.30 Checks" }]
+    },
+    "commands": [
+      { "command": "secRegSp.scanWorkspace", "title": "SEC Reg S-P Linter: Scan Configs Locally (Zero Upload)" },
+      { "command": "secRegSp.exportSarif", "title": "SEC Reg S-P Linter: Export SARIF 2.1.0 Report" },
+      { "command": "secRegSp.openWebTool", "title": "SEC Reg S-P Linter: Open 30-Day Breach Notice Generator" },
+      { "command": "secRegSp.openUpgrade", "title": "SEC Reg S-P Linter: Unlock $9 30d Solo or $49 90d Team Pass" },
+      { "command": "secRegSp.copyExpenseNote", "title": "SEC Reg S-P Linter: Copy Manager Expense Note (PDF/VAT Receipt)" }
+    ]
+  }
+}
