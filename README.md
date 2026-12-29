@@ -1,5 +1,7 @@
 # SEC Reg S-P 30-Day Breach Notice Linter
 
+![SEC Reg S-P 30-Day Breach Notice Linter](media/banner.png)
+
 Locally validate amended **SEC Regulation S-P (`17 CFR 248.30`)** incident-response and breach-notice JSON configurations inside VS Code and Open VSX.
 
 Compliance dates in effect:

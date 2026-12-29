@@ -2,7 +2,7 @@
   "name": "sec-reg-sp-breach-linter",
   "displayName": "SEC Reg S-P 30-Day Breach Notice Linter",
   "description": "Free local linter for amended SEC Regulation S-P (17 CFR 248.30) incident-response JSON configs, 30-day breach-notice deadlines, and service-provider 72h notification controls.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {
