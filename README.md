@@ -2,6 +2,9 @@
 
 ![SEC Reg S-P 30-Day Breach Notice Linter](media/banner.png)
 
+**[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.sec-reg-sp-breach-linter)** · Quick Open: `ext install flyinghippo.sec-reg-sp-breach-linter`
+
+
 Locally validate amended **SEC Regulation S-P (`17 CFR 248.30`)** incident-response and breach-notice JSON configurations inside VS Code and Open VSX.
 
 Compliance dates in effect:
