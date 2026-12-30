@@ -22,7 +22,7 @@ Compliance dates in effect:
 > Disclaimer: Technical configuration preflight only; not legal advice or SEC/FINRA compliance certification.
 
 ## Companion Web Tool & Optional Hosted Compliance Suite
-- Interactive Web Generator: [SEC Reg S-P 30-Day Breach Notice Generator](https://tryouraitools.com/tools/sec-reg-sp-ria-30-day-breach-notice-generator/?utm_source=openvsx&utm_medium=readme&utm_campaign=sec_reg_sp_2027)
+- Interactive Web Generator: [SEC Reg S-P 30-Day Breach Notice Generator](https://tryouraitools.com/tools/sec-reg-sp-ria-30-day-breach-notice-generator/?utm_source=github&utm_medium=readme&utm_campaign=sec_reg_sp_2027)
 - Optional Hosted MCP API Passes (Creem instant PDF/VAT receipt, zero auto-renew, shared across 5 compliance gateways):
   - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
   - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
