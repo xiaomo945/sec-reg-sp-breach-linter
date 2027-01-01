@@ -27,3 +27,7 @@ Compliance dates in effect:
   - **30-Day Solo Pass ($9 one-time)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
   - **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
   - **Claim Key & mcp.json**: `https://us-compliance-api.tryouraitools.com/claim`
+
+## Feedback & Reviews
+
+Found a real issue caught before CI or production? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.sec-reg-sp-breach-linter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
